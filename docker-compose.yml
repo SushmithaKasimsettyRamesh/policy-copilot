@@ -1,0 +1,38 @@
+# Local stack that mirrors production:
+#   qdrant   <-> Azure AI Search
+#   redis    <-> Azure Cache for Redis
+#   postgres <-> Azure Database for PostgreSQL (checkpointer / identity)
+#   api      <-> Azure Container Apps
+#   ui       <-> Streamlit front end
+services:
+  qdrant:
+    image: qdrant/qdrant:latest
+    ports: ["6333:6333"]
+    volumes: [qdrant_data:/qdrant/storage]
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]
+  postgres:
+    image: postgres:16-alpine
+    environment: {POSTGRES_PASSWORD: devpass, POSTGRES_DB: copilot}
+    ports: ["5432:5432"]
+    volumes: [pg_data:/var/lib/postgresql/data]
+  api:
+    build: .
+    environment:
+      VECTOR_BACKEND: qdrant
+      QDRANT_URL: http://qdrant:6333
+      REDIS_URL: redis://redis:6379/0
+      POSTGRES_URL: postgresql://postgres:devpass@postgres:5432/copilot
+      EMBED_BACKEND: ${EMBED_BACKEND:-fake}
+      LLM_BACKEND: ${LLM_BACKEND:-fake}
+    ports: ["8000:8000"]
+    depends_on: [qdrant, redis, postgres]
+  ui:
+    build: .
+    command: streamlit run ui/streamlit_app.py --server.port 8501 --server.address 0.0.0.0
+    ports: ["8501:8501"]
+    depends_on: [api]
+volumes:
+  qdrant_data: {}
+  pg_data: {}

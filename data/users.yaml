@@ -1,0 +1,17 @@
+# Stand-in for the identity provider (Entra ID in production).
+teams:
+  payments:   {manager: maria}
+  risk:       {manager: daniel}
+  compliance: {manager: priya}
+  legal:      {manager: james}
+  security:   {manager: alex}
+  support:    {manager: maria}
+users:
+  sush:   {team: payments,  roles: [policy_editor]}        # can edit payments policies
+  maria:  {team: payments,  roles: [manager]}              # manager of payments + support
+  tom:    {team: support,   roles: []}                     # read-only, public docs only
+  rita:   {team: risk,      roles: [risk]}                 # sees risk-restricted docs
+  daniel: {team: risk,      roles: [risk, manager]}
+  priya:  {team: compliance,roles: [manager, policy_editor]}
+  james:  {team: legal,     roles: [legal, policy_editor]}
+  alex:   {team: security,  roles: [security, manager]}

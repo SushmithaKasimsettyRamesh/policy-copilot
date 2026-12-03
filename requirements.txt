@@ -1,0 +1,8 @@
+# Core (offline-friendly)
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic>=2.8.0
+PyYAML>=6.0
+rank-bm25>=0.2.2
+qdrant-client>=1.9.0        # also gives local/in-memory mode for experiments
+numpy>=1.26

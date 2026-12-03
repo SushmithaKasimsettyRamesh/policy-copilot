@@ -1,0 +1,851 @@
+[
+ {
+  "doc_id": "refund_us",
+  "title": "Refund Policy (US)",
+  "sections": [
+   "Eligibility",
+   "Approval thresholds",
+   "Processing time",
+   "Exceptions",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "payments",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "US",
+  "topic": "refund"
+ },
+ {
+  "doc_id": "refund_canada",
+  "title": "Refund Policy (Canada)",
+  "sections": [
+   "Eligibility",
+   "Approval thresholds",
+   "Processing time",
+   "Exceptions",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "payments",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "Canada",
+  "topic": "refund"
+ },
+ {
+  "doc_id": "refund_uk",
+  "title": "Refund Policy (UK)",
+  "sections": [
+   "Eligibility",
+   "Approval thresholds",
+   "Processing time",
+   "Exceptions",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "payments",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "UK",
+  "topic": "refund"
+ },
+ {
+  "doc_id": "refund_eu",
+  "title": "Refund Policy (EU)",
+  "sections": [
+   "Eligibility",
+   "Approval thresholds",
+   "Processing time",
+   "Exceptions",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "payments",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "EU",
+  "topic": "refund"
+ },
+ {
+  "doc_id": "refund_australia",
+  "title": "Refund Policy (Australia)",
+  "sections": [
+   "Eligibility",
+   "Approval thresholds",
+   "Processing time",
+   "Exceptions",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "payments",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "Australia",
+  "topic": "refund"
+ },
+ {
+  "doc_id": "chargeback_us",
+  "title": "Chargeback Handling Policy (US)",
+  "sections": [
+   "Response timelines",
+   "Evidence requirements",
+   "Thresholds",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "payments",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "US",
+  "topic": "chargeback"
+ },
+ {
+  "doc_id": "chargeback_canada",
+  "title": "Chargeback Handling Policy (Canada)",
+  "sections": [
+   "Response timelines",
+   "Evidence requirements",
+   "Thresholds",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "payments",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "Canada",
+  "topic": "chargeback"
+ },
+ {
+  "doc_id": "chargeback_uk",
+  "title": "Chargeback Handling Policy (UK)",
+  "sections": [
+   "Response timelines",
+   "Evidence requirements",
+   "Thresholds",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "payments",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "UK",
+  "topic": "chargeback"
+ },
+ {
+  "doc_id": "chargeback_eu",
+  "title": "Chargeback Handling Policy (EU)",
+  "sections": [
+   "Response timelines",
+   "Evidence requirements",
+   "Thresholds",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "payments",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "EU",
+  "topic": "chargeback"
+ },
+ {
+  "doc_id": "chargeback_australia",
+  "title": "Chargeback Handling Policy (Australia)",
+  "sections": [
+   "Response timelines",
+   "Evidence requirements",
+   "Thresholds",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "payments",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "Australia",
+  "topic": "chargeback"
+ },
+ {
+  "doc_id": "payment_failure_us",
+  "title": "Payment Failure and Retry Policy (US)",
+  "sections": [
+   "Retry schedule",
+   "Customer notification",
+   "Common failure codes",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "payments",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "US",
+  "topic": "payment_failure"
+ },
+ {
+  "doc_id": "payment_failure_canada",
+  "title": "Payment Failure and Retry Policy (Canada)",
+  "sections": [
+   "Retry schedule",
+   "Customer notification",
+   "Common failure codes",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "payments",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "Canada",
+  "topic": "payment_failure"
+ },
+ {
+  "doc_id": "payment_failure_uk",
+  "title": "Payment Failure and Retry Policy (UK)",
+  "sections": [
+   "Retry schedule",
+   "Customer notification",
+   "Common failure codes",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "payments",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "UK",
+  "topic": "payment_failure"
+ },
+ {
+  "doc_id": "payment_failure_eu",
+  "title": "Payment Failure and Retry Policy (EU)",
+  "sections": [
+   "Retry schedule",
+   "Customer notification",
+   "Common failure codes",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "payments",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "EU",
+  "topic": "payment_failure"
+ },
+ {
+  "doc_id": "payment_failure_australia",
+  "title": "Payment Failure and Retry Policy (Australia)",
+  "sections": [
+   "Retry schedule",
+   "Customer notification",
+   "Common failure codes",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "payments",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "Australia",
+  "topic": "payment_failure"
+ },
+ {
+  "doc_id": "settlement_us",
+  "title": "Settlement and Payout Policy (US)",
+  "sections": [
+   "Payout schedule",
+   "Holds",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "treasury",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "US",
+  "topic": "settlement"
+ },
+ {
+  "doc_id": "settlement_canada",
+  "title": "Settlement and Payout Policy (Canada)",
+  "sections": [
+   "Payout schedule",
+   "Holds",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "treasury",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "Canada",
+  "topic": "settlement"
+ },
+ {
+  "doc_id": "settlement_uk",
+  "title": "Settlement and Payout Policy (UK)",
+  "sections": [
+   "Payout schedule",
+   "Holds",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "treasury",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "UK",
+  "topic": "settlement"
+ },
+ {
+  "doc_id": "settlement_eu",
+  "title": "Settlement and Payout Policy (EU)",
+  "sections": [
+   "Payout schedule",
+   "Holds",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "treasury",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "EU",
+  "topic": "settlement"
+ },
+ {
+  "doc_id": "settlement_australia",
+  "title": "Settlement and Payout Policy (Australia)",
+  "sections": [
+   "Payout schedule",
+   "Holds",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "treasury",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "Australia",
+  "topic": "settlement"
+ },
+ {
+  "doc_id": "kyc_us",
+  "title": "KYC and Onboarding Policy (US)",
+  "sections": [
+   "Verification levels",
+   "Re-verification",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "compliance",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "US",
+  "topic": "kyc"
+ },
+ {
+  "doc_id": "kyc_canada",
+  "title": "KYC and Onboarding Policy (Canada)",
+  "sections": [
+   "Verification levels",
+   "Re-verification",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "compliance",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "Canada",
+  "topic": "kyc"
+ },
+ {
+  "doc_id": "kyc_uk",
+  "title": "KYC and Onboarding Policy (UK)",
+  "sections": [
+   "Verification levels",
+   "Re-verification",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "compliance",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "UK",
+  "topic": "kyc"
+ },
+ {
+  "doc_id": "kyc_eu",
+  "title": "KYC and Onboarding Policy (EU)",
+  "sections": [
+   "Verification levels",
+   "Re-verification",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "compliance",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "EU",
+  "topic": "kyc"
+ },
+ {
+  "doc_id": "kyc_australia",
+  "title": "KYC and Onboarding Policy (Australia)",
+  "sections": [
+   "Verification levels",
+   "Re-verification",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "compliance",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "Australia",
+  "topic": "kyc"
+ },
+ {
+  "doc_id": "risk_review_us",
+  "title": "Risk Review Policy (US)",
+  "sections": [
+   "Escalation",
+   "Review SLA",
+   "Model overrides",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "risk",
+  "allowed_roles": [
+   "risk"
+  ],
+  "region": "US",
+  "topic": "risk_review"
+ },
+ {
+  "doc_id": "risk_review_canada",
+  "title": "Risk Review Policy (Canada)",
+  "sections": [
+   "Escalation",
+   "Review SLA",
+   "Model overrides",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "risk",
+  "allowed_roles": [
+   "risk"
+  ],
+  "region": "Canada",
+  "topic": "risk_review"
+ },
+ {
+  "doc_id": "risk_review_uk",
+  "title": "Risk Review Policy (UK)",
+  "sections": [
+   "Escalation",
+   "Review SLA",
+   "Model overrides",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "risk",
+  "allowed_roles": [
+   "risk"
+  ],
+  "region": "UK",
+  "topic": "risk_review"
+ },
+ {
+  "doc_id": "risk_review_eu",
+  "title": "Risk Review Policy (EU)",
+  "sections": [
+   "Escalation",
+   "Review SLA",
+   "Model overrides",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "risk",
+  "allowed_roles": [
+   "risk"
+  ],
+  "region": "EU",
+  "topic": "risk_review"
+ },
+ {
+  "doc_id": "risk_review_australia",
+  "title": "Risk Review Policy (Australia)",
+  "sections": [
+   "Escalation",
+   "Review SLA",
+   "Model overrides",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "risk",
+  "allowed_roles": [
+   "risk"
+  ],
+  "region": "Australia",
+  "topic": "risk_review"
+ },
+ {
+  "doc_id": "fraud_escalation_us",
+  "title": "Fraud Escalation Playbook (US)",
+  "sections": [
+   "Immediate actions",
+   "Law enforcement",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "risk",
+  "allowed_roles": [
+   "risk"
+  ],
+  "region": "US",
+  "topic": "fraud_escalation"
+ },
+ {
+  "doc_id": "fraud_escalation_canada",
+  "title": "Fraud Escalation Playbook (Canada)",
+  "sections": [
+   "Immediate actions",
+   "Law enforcement",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "risk",
+  "allowed_roles": [
+   "risk"
+  ],
+  "region": "Canada",
+  "topic": "fraud_escalation"
+ },
+ {
+  "doc_id": "fraud_escalation_uk",
+  "title": "Fraud Escalation Playbook (UK)",
+  "sections": [
+   "Immediate actions",
+   "Law enforcement",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "risk",
+  "allowed_roles": [
+   "risk"
+  ],
+  "region": "UK",
+  "topic": "fraud_escalation"
+ },
+ {
+  "doc_id": "fraud_escalation_eu",
+  "title": "Fraud Escalation Playbook (EU)",
+  "sections": [
+   "Immediate actions",
+   "Law enforcement",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "risk",
+  "allowed_roles": [
+   "risk"
+  ],
+  "region": "EU",
+  "topic": "fraud_escalation"
+ },
+ {
+  "doc_id": "fraud_escalation_australia",
+  "title": "Fraud Escalation Playbook (Australia)",
+  "sections": [
+   "Immediate actions",
+   "Law enforcement",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "risk",
+  "allowed_roles": [
+   "risk"
+  ],
+  "region": "Australia",
+  "topic": "fraud_escalation"
+ },
+ {
+  "doc_id": "vendor_contracts_us",
+  "title": "Vendor Contract Policy (US)",
+  "sections": [
+   "Penalty clauses",
+   "Renewal",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "legal",
+  "allowed_roles": [
+   "legal"
+  ],
+  "region": "US",
+  "topic": "vendor_contracts"
+ },
+ {
+  "doc_id": "vendor_contracts_canada",
+  "title": "Vendor Contract Policy (Canada)",
+  "sections": [
+   "Penalty clauses",
+   "Renewal",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "legal",
+  "allowed_roles": [
+   "legal"
+  ],
+  "region": "Canada",
+  "topic": "vendor_contracts"
+ },
+ {
+  "doc_id": "vendor_contracts_uk",
+  "title": "Vendor Contract Policy (UK)",
+  "sections": [
+   "Penalty clauses",
+   "Renewal",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "legal",
+  "allowed_roles": [
+   "legal"
+  ],
+  "region": "UK",
+  "topic": "vendor_contracts"
+ },
+ {
+  "doc_id": "vendor_contracts_eu",
+  "title": "Vendor Contract Policy (EU)",
+  "sections": [
+   "Penalty clauses",
+   "Renewal",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "legal",
+  "allowed_roles": [
+   "legal"
+  ],
+  "region": "EU",
+  "topic": "vendor_contracts"
+ },
+ {
+  "doc_id": "vendor_contracts_australia",
+  "title": "Vendor Contract Policy (Australia)",
+  "sections": [
+   "Penalty clauses",
+   "Renewal",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "legal",
+  "allowed_roles": [
+   "legal"
+  ],
+  "region": "Australia",
+  "topic": "vendor_contracts"
+ },
+ {
+  "doc_id": "data_retention_us",
+  "title": "Data Retention Policy (US)",
+  "sections": [
+   "Retention periods",
+   "Deletion requests",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "compliance",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "US",
+  "topic": "data_retention"
+ },
+ {
+  "doc_id": "data_retention_canada",
+  "title": "Data Retention Policy (Canada)",
+  "sections": [
+   "Retention periods",
+   "Deletion requests",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "compliance",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "Canada",
+  "topic": "data_retention"
+ },
+ {
+  "doc_id": "data_retention_uk",
+  "title": "Data Retention Policy (UK)",
+  "sections": [
+   "Retention periods",
+   "Deletion requests",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "compliance",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "UK",
+  "topic": "data_retention"
+ },
+ {
+  "doc_id": "data_retention_eu",
+  "title": "Data Retention Policy (EU)",
+  "sections": [
+   "Retention periods",
+   "Deletion requests",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "compliance",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "EU",
+  "topic": "data_retention"
+ },
+ {
+  "doc_id": "data_retention_australia",
+  "title": "Data Retention Policy (Australia)",
+  "sections": [
+   "Retention periods",
+   "Deletion requests",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "compliance",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "Australia",
+  "topic": "data_retention"
+ },
+ {
+  "doc_id": "access_mgmt_us",
+  "title": "Access Management Policy (US)",
+  "sections": [
+   "Access reviews",
+   "Offboarding",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "security",
+  "allowed_roles": [
+   "security"
+  ],
+  "region": "US",
+  "topic": "access_mgmt"
+ },
+ {
+  "doc_id": "access_mgmt_canada",
+  "title": "Access Management Policy (Canada)",
+  "sections": [
+   "Access reviews",
+   "Offboarding",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "security",
+  "allowed_roles": [
+   "security"
+  ],
+  "region": "Canada",
+  "topic": "access_mgmt"
+ },
+ {
+  "doc_id": "access_mgmt_uk",
+  "title": "Access Management Policy (UK)",
+  "sections": [
+   "Access reviews",
+   "Offboarding",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "security",
+  "allowed_roles": [
+   "security"
+  ],
+  "region": "UK",
+  "topic": "access_mgmt"
+ },
+ {
+  "doc_id": "access_mgmt_eu",
+  "title": "Access Management Policy (EU)",
+  "sections": [
+   "Access reviews",
+   "Offboarding",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "security",
+  "allowed_roles": [
+   "security"
+  ],
+  "region": "EU",
+  "topic": "access_mgmt"
+ },
+ {
+  "doc_id": "access_mgmt_australia",
+  "title": "Access Management Policy (Australia)",
+  "sections": [
+   "Access reviews",
+   "Offboarding",
+   "Roles and responsibilities",
+   "Audit and reporting"
+  ],
+  "owner_team": "security",
+  "allowed_roles": [
+   "security"
+  ],
+  "region": "Australia",
+  "topic": "access_mgmt"
+ },
+ {
+  "doc_id": "10k_northbridge_2025",
+  "title": "NorthBridge Payments 10-K (FY2025)",
+  "sections": [
+   "Item 1. Business",
+   "Item 1. Business",
+   "Item 1A. Risk Factors",
+   "Item 1A. Risk Factors",
+   "Item 3. Legal Proceedings",
+   "Item 7. Management's Discussion and Analysis",
+   "Item 7. Management's Discussion and Analysis",
+   "Item 7. Management's Discussion and Analysis",
+   "Item 7A. Quantitative and Qualitative Disclosures About Market Risk",
+   "Item 8. Financial Statements (Selected)",
+   "Item 8. Financial Statements (Selected)",
+   "Item 1A. Risk Factors"
+  ],
+  "owner_team": "finance",
+  "allowed_roles": [
+   "all"
+  ],
+  "region": "US",
+  "topic": "10k_filing"
+ }
+]

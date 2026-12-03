@@ -1,0 +1,12 @@
+# Production backends (need network / keys)
+openai>=1.40.0
+azure-search-documents>=11.6.0
+azure-storage-blob>=12.19.0
+azure-identity>=1.17.0
+redis>=5.0.0
+tiktoken>=0.7.0
+sentence-transformers>=3.0.0   # cross-encoder reranker
+langgraph>=0.2.0
+langgraph-checkpoint-postgres>=1.0.0
+mcp>=1.0.0
+streamlit>=1.37.0
